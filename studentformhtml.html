@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Verification Form</title>
+</head>
+<body>
+
+    <h1 align="center">Employee Verification Form</h1>
+    <p align="center">Please fill in your correct information</p>
+    
+    <form>
+
+        <h3>1. Personal Information</h3>
+
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter full name">
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date">
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" placeholder="Enter email">
+        <br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" placeholder="Enter mobile number">
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea placeholder="Enter full address"></textarea>
+        <br><br>
+
+        <hr>
+
+        <h3>2. Employment Information</h3>
+
+        <label>Employee ID:</label><br>
+        <input type="text" placeholder="Enter employee ID">
+        <br><br>
+
+        <label>Department:</label><br>
+        <select>
+            <option>Select department</option>
+            <option>IT</option>
+            <option>HR</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+        </select>
+        <br><br>
+
+        <label>Designation:</label><br>
+        <input type="text" placeholder="Enter designation">
+        <br><br>
+
+        <label>Date of Joining:</label><br>
+        <input type="date">
+        <br><br>
+
+        <hr>
+
+        <h3>3. Identity Verification</h3>
+
+        <label>ID Proof Type:</label><br>
+        <select>
+            <option>Select ID Proof</option>
+            <option>Aadhar Card</option>
+            <option>PAN Card</option>
+            <option>Passport</option>
+            <option>Driving License</option>
+        </select>
+        <br><br>
+
+        <label>ID Proof Number:</label><br>
+        <input type="text" placeholder="Enter ID number">
+        <br><br>
+
+        <label>Upload ID Proof:</label><br>
+        <input type="file">
+        <br><br>
+
+        <hr>
+
+        <h3>4. Previous Employment Details</h3>
+
+        <label>Previous Company:</label><br>
+        <input type="text" placeholder="Enter previous company name">
+        <br><br>
+
+        <label>Total Experience:</label><br>
+        <input type="text" placeholder="Enter total experience">
+        <br><br>
+
+        <hr>
+
+        <h3>5. Declaration</h3>
+
+        <input type="checkbox" name="declaration">
+        I hereby declare that all the information provided above is correct.
+        <br><br>
+
+        <button type="submit">Submit Form</button>
+
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+</body>
+</html>
